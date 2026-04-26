@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Accredian Enterprise Page - Assignment Submission
 
-## Getting Started
+A responsive partial clone of the Accredian Enterprise landing page built with Next.js App Router and Tailwind CSS.
 
-First, run the development server:
+## Live Demo
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Vercel URL: _Add your deployed link here after deployment_
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Repository
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- GitHub URL: _Add your repository link here_
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Setup Instructions
 
-## Learn More
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Run the project:
+   ```bash
+   npm run dev
+   ```
+3. Open [http://localhost:3000](http://localhost:3000).
 
-To learn more about Next.js, take a look at the following resources:
+## Approach Taken
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Built with **Next.js (App Router)** and **TypeScript**.
+- Styled with **Tailwind CSS** using reusable section components.
+- Implemented a clean one-page structure:
+  - Sticky navbar with mobile menu
+  - Hero section with stats
+  - Services section
+  - Process section
+  - Testimonials section
+  - Footer
+- Added bonus **lead capture form**.
+- Integrated form submission with **Next.js API route** at `src/app/api/lead/route.ts`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## API Integration
 
-## Deploy on Vercel
+- Endpoint: `POST /api/lead`
+- Validates:
+  - Required fields (name, email, company, teamSize)
+  - Email format
+- Returns success/error JSON response for form feedback.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## AI Usage Explanation
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Where AI Helped
+
+- Generating the initial project scaffold and page section structure.
+- Drafting reusable component patterns and content placeholders.
+- Speeding up base layout and responsive class planning.
+
+### What Was Improved Manually
+
+- Refined component architecture and naming for maintainability.
+- Adjusted spacing, typography, and section flow for cleaner UX.
+- Added robust form handling states and API validation.
+- Improved submission-focused README structure for evaluation criteria.
+
+## Improvements With More Time
+
+- Match visuals more closely to the source page (images/animations/brand assets).
+- Add scroll spy active nav highlights and richer micro-interactions.
+- Persist lead data to a real database (e.g., Supabase/PostgreSQL).
+- Add automated tests (unit + integration + accessibility checks).
+- Include CMS-driven content for easier updates.
+
+## Deployment (Vercel)
+
+1. Push this project to GitHub.
+2. Import the repo in [Vercel](https://vercel.com/).
+3. Deploy with default Next.js settings.
+4. Update the **Live Demo** link above.
